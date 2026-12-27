@@ -2,8 +2,9 @@
   "domain": "cellar_tracker",
   "name": "Cellar Tracker",
   "documentation": "https://github.com/ahoernecke/ha_cellar_tracker",
+  "issue_tracker": "https://github.com/thewolf-oz/ha_cellar_tracker/issues",
   "dependencies": [],
-  "version": "a98099c",
+  "version": "2026.12.27.1",
   "codeowners": ["@thewolf-oz"],
   "requirements": ["cellartracker"]
 }

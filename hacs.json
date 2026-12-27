@@ -2,6 +2,6 @@
   "name": "Cellar Tracker -- Wine Collection Management",
   "render_readme": true,
   "domain": "cellar_tracker",
-  "documentation": "https://github.com/ahoernecke/ha_cellar_tracker",
-  "issue_tracker": "https://github.com/ahoernecke/ha_cellar_tracker/issues",
+  "documentation": "https://github.com/thewolf-oz/ha_cellar_tracker",
+  "issue_tracker": "https://github.com/thewolf-oz/ha_cellar_tracker/issues",
 }

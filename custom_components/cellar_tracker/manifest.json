@@ -3,7 +3,7 @@
   "name": "Cellar Tracker",
   "documentation": "https://github.com/ahoernecke/ha_cellar_tracker",
   "dependencies": [],
-  "version": "1c25e81",
+  "version": "a98099c",
   "codeowners": ["@thewolf-oz"],
   "requirements": ["cellartracker"]
 }

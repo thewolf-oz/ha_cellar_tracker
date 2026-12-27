@@ -199,5 +199,49 @@ columns:
 sort_by: count-
 ```
 
+**Bottles by Bin**
+```
+type: custom:flex-table-card
+title: Bottles by Bin
+entities:
+  include: sensor.cellar_tracker_bin*
+columns:
+  - name: Country
+    data: sub_type
+  - name: Count
+    data: count
+  - name: Percentage
+    data: '%'
+    modify: parseFloat(x).toFixed(0)
+    suffix: '%'
+  - name: Average Value
+    data: value_avg
+    prefix: $
+    modify: parseFloat(x).toFixed(0)
+sort_by: count-
+```
+
+**Bottles by Bottle Size**
+```
+type: custom:flex-table-card
+title: Bottles by Bottle Size
+entities:
+  include: sensor.cellar_tracker_size*
+columns:
+  - name: Country
+    data: sub_type
+  - name: Count
+    data: count
+  - name: Percentage
+    data: '%'
+    modify: parseFloat(x).toFixed(0)
+    suffix: '%'
+  - name: Average Value
+    data: value_avg
+    prefix: $
+    modify: parseFloat(x).toFixed(0)
+sort_by: count-
+```
+
 # Contribute
 Feel free to contribute by opening a PR, issue on this project
